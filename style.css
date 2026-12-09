@@ -1,0 +1,76 @@
+/* === VARIABLES === */
+
+:root {
+    --color-snow: snow;
+    --font-body: arial, sans-serif;
+}
+
+
+/* === BASE=== */
+
+body {
+    background-color: var(--color-snow);
+    font-family: var(--font-body);
+}
+
+.experience-title {
+    font-size: large;
+}
+
+/* === HEADER === */
+
+h1 {
+    font-size: x-large;
+}
+
+#garry {
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 50%; 
+}
+
+#main-nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: flex-end;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* === MAIN === */
+
+.company-logo {
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+
+#street-group {
+    object-fit: cover;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* === FOOTER === */
+
+.social-logo {
+    width: 100px;
+    height: 100px;
+}
